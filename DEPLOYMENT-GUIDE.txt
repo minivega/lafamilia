@@ -1,0 +1,9 @@
+DEPLOYMENT GUIDE - CentralMed Security Platform
+===============================================
+1) Copy repository to an internal management server (Domain Admin).
+2) Right-click INSTALL.ps1 -> Run as Administrator.
+3) Verify \\<server>\metrics exists and is encrypted (SMB3).
+4) Launch GUI via OneClick-Prepare-Remediation.ps1 (if not auto-launched).
+5) Use 'Preflight' on a test OU; create phase groups; apply a subset of controls to Phase1.
+6) Generate RSoP (Compliance) for pilot hosts.
+7) Roll back by removing hosts from phase groups or restoring snapshots.

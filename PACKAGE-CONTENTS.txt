@@ -1,0 +1,4 @@
+PACKAGE CONTENTS - CentralMed Security Platform
+Core Scripts: INSTALL.ps1, Bootstrap-CentralMedPlatform.ps1, FirstRun-Configurator.ps1, OneClick-Prepare-Remediation.ps1, README.md, DEPLOYMENT-GUIDE.txt, PACKAGE-CONTENTS.txt
+Remediation: Engine.ps1, GUI/Dashboard.ps1, Controls/*.ps1, Modules/*.psm1, Data/*.json
+Analyzer: scripts/metrics-collector.ps1, scripts/cleanup.ps1, viewer/metrics_viewer.py, viewer/requirements.txt, deployment/scheduled-task-template.xml, security/*.ps1
